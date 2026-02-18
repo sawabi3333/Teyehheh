@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لعبة تلبيس بنات</title>
+
+<style>
+body {
+    font-family: Tahoma;
+    text-align: center;
+    background: #ffe6f0;
+}
+
+h1 {
+    color: #ff4da6;
+}
+
+.game {
+    position: relative;
+    width: 250px;
+    margin: 20px auto;
+}
+
+.base {
+    width: 250px;
+}
+
+.clothes {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+}
+
+.buttons img {
+    width: 70px;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 10px;
+    border: 2px solid #fff;
+    transition: 0.3s;
+}
+
+.buttons img:hover {
+    transform: scale(1.1);
+    border-color: #ff4da6;
+}
+</style>
+</head>
+
+<body>
+
+<h1>لعبة تلبيس البنات 👗</h1>
+
+<div class="game">
+    <!-- صورة البنت الأساسية -->
+    <img src="https://i.imgur.com/3QfKuz1.png" class="base">
+
+    <!-- الملابس اللي هتتغير -->
+    <img id="dress" class="clothes" src="">
+</div>
+
+<h2>اختاري الفستان:</h2>
+
+<div class="buttons">
+    <img src="https://i.imgur.com/W1bXQ9k.png" onclick="changeDress(this.src)">
+    <img src="https://i.imgur.com/LK6RZ8Z.png" onclick="changeDress(this.src)">
+    <img src="https://i.imgur.com/0XKzn8y.png" onclick="changeDress(this.src)">
+</div>
+
+<script>
+function changeDress(src) {
+    document.getElementById("dress").src = src;
+}
+</script>
+
+</body>
+</html>
